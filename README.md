@@ -2,6 +2,8 @@
 
 A Track A contract authoring demo. Turn business inputs into a reviewable mutual NDA while keeping changes to disclosure rights under human control.
 
+**Live Demo:** [https://clausecraft-ai-jade.vercel.app](https://clausecraft-ai-jade.vercel.app)
+
 Select **Load Sample → Analyze with Gemini**. Inspect the cited language, accept the consent clarification or omit the request, then generate a preview and download the Word document. Use fictional data only. Business inputs are sent to Google Gemini.
 
 ## Architecture
