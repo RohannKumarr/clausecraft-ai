@@ -9,3 +9,6 @@ Gemini 3.5 Flash completed an initial review but the sample later returned HTTP 
 
 ## Payment input validation
 The placeholder check rejected N/A in the inapplicable payment field. Normalizing payment before validation keeps it out of review and drafting. A regression test covers N/A, blank and commercial terms.
+
+## Vercel repository integration
+Automatic repository linking returned HTTP 400 because the Vercel GitHub integration was missing. Published from the checked-out GitHub commit through Vercel CLI. The public API passed sample review, generation and DOCX checks. Future pushes require a CLI deployment until the integration is connected.
